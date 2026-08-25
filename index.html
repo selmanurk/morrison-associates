@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Morrison &amp; Associates | Precision in Practice</title>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Public+Sans:wght@100..900&amp;family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary-fixed": "#3b0800",
+                        "surface-container-highest": "#e3e3de",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed-variant": "#881f00",
+                        "tertiary-fixed": "#ffdbd1",
+                        "surface-dim": "#dadad5",
+                        "outline-variant": "#bfc9c4",
+                        "outline": "#707975",
+                        "primary-fixed-dim": "#94d3c1",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed-variant": "#065043",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#c1c7cf",
+                        "surface-bright": "#fafaf5",
+                        "primary": "#00342b",
+                        "on-primary-fixed": "#00201a",
+                        "error": "#ba1a1a",
+                        "surface-container-low": "#f4f4ef",
+                        "on-secondary-fixed-variant": "#41474e",
+                        "primary-container": "#004d40",
+                        "tertiary-container": "#821e00",
+                        "surface-container-high": "#e8e8e3",
+                        "on-secondary-fixed": "#161c22",
+                        "secondary-container": "#dde3eb",
+                        "surface-tint": "#29695b",
+                        "on-primary": "#ffffff",
+                        "primary-fixed": "#afefdd",
+                        "on-surface": "#1a1c19",
+                        "on-secondary-container": "#5f656c",
+                        "background": "#fafaf5",
+                        "inverse-on-surface": "#f1f1ec",
+                        "on-background": "#1a1c19",
+                        "surface": "#fafaf5",
+                        "inverse-primary": "#94d3c1",
+                        "on-primary-container": "#7ebdac",
+                        "tertiary-fixed-dim": "#ffb5a1",
+                        "secondary": "#595f66",
+                        "surface-container": "#eeeee9",
+                        "on-surface-variant": "#3f4945",
+                        "surface-variant": "#e3e3de",
+                        "tertiary": "#5b1200",
+                        "on-tertiary-container": "#ff9477",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#dde3eb",
+                        "inverse-surface": "#2f312e",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Newsreader", "serif"],
+                        "body": ["Public Sans", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 200, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-nav {
+            backdrop-filter: blur(16px);
+        }
+        .architectural-grid {
+            background-image: radial-gradient(circle, #707975 1px, transparent 1px);
+            background-size: 40px 40px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center px-12 py-6 bg-emerald-950/70 backdrop-blur-xl dark:bg-black/70 rounded-none mt-4 mx-auto max-w-7xl shadow-2xl shadow-black/20 font-serif italic tracking-tight">
+<div class="text-xl font-bold tracking-tighter text-stone-50">Morrison &amp; Associates</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-stone-300 hover:text-emerald-200 transition-colors duration-300" href="#">Expertise</a>
+<a class="text-stone-300 hover:text-emerald-200 transition-colors duration-300" href="#">Authority</a>
+<a class="text-stone-300 hover:text-emerald-200 transition-colors duration-300" href="#">Firm</a>
+<a class="text-stone-300 hover:text-emerald-200 transition-colors duration-300" href="#">Clientele</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="bg-primary text-on-primary px-6 py-2 rounded-none font-label uppercase tracking-widest text-xs hover:bg-primary-container transition-all duration-300">Consultation</button>
+<span class="material-symbols-outlined text-stone-50 md:hidden">menu</span>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-start px-12 overflow-hidden bg-surface">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent z-10"></div>
+<img alt="Architectural abstraction" class="w-full h-full object-cover" data-alt="Monolithic modern concrete architecture with sharp shadows and dramatic sunlight hitting a textured facade in high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDi07iVj_hptgszNPi681v8gttHf6rMZaslWh0TYRSUZEgvJakilBSTCGlWBf6nsbjFrEiuus_zWei6DYsNtzWxJrctdvoEb2Gi5_9NjSLXnfdw7besuNPvv5SBrYawkkOxwqd9w5uNrgGedzYRUbQBLNAK2zsZv39uX7t-qL0T7i8IRij0tT4c3xkaltuWuixLxDJveiqQVD2fIRX2tIeI-Ks1TWpzQK31-4__q0K8Pk1CrH2AEs1nBLninNJ20qsw4U3MNh5teYa8"/>
+</div>
+<div class="relative z-20 max-w-4xl pt-24">
+<span class="font-label uppercase tracking-[0.4em] text-primary mb-6 block text-sm">Established MCMXXIV</span>
+<h1 class="font-headline text-[clamp(3.5rem,10vw,7rem)] leading-[0.95] tracking-tighter text-primary font-extrabold mb-12">
+                Precision in Practice<span class="text-tertiary">.</span>
+</h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-2xl mb-12 leading-relaxed">
+                Strategic legal architecture for global enterprises. We translate complex regulation into competitive advantage.
+            </p>
+<div class="flex flex-col sm:flex-row gap-8">
+<button class="bg-primary text-on-primary px-10 py-5 rounded-none font-label uppercase tracking-widest text-sm hover:scale-[1.02] transition-transform duration-300">
+                    Schedule Consultation
+                </button>
+<button class="text-primary font-label uppercase tracking-widest text-sm py-5 relative group">
+                    Our Expertise
+                    <span class="absolute bottom-4 left-0 w-1/2 h-[2px] bg-primary group-hover:w-full transition-all duration-300"></span>
+</button>
+</div>
+</div>
+<div class="absolute bottom-12 right-12 hidden lg:block">
+<div class="flex flex-col items-end gap-2 border-r-4 border-tertiary pr-6">
+<span class="font-label text-xs uppercase tracking-widest text-outline">Project Integrity</span>
+<span class="font-headline text-3xl italic">A-001</span>
+</div>
+</div>
+</section>
+<!-- Practice Areas Grid -->
+<section class="py-32 px-12 bg-surface-container-low relative">
+<div class="architectural-grid absolute inset-0 pointer-events-none"></div>
+<div class="max-w-7xl mx-auto relative z-10">
+<div class="mb-24 flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div class="max-w-xl">
+<h2 class="font-headline text-5xl md:text-6xl text-primary font-bold mb-6">Expertise Areas</h2>
+<div class="w-24 h-1 bg-tertiary"></div>
+</div>
+<p class="font-body text-on-surface-variant uppercase tracking-widest text-xs">Structural Legal Solutions</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0">
+<!-- Card 1 -->
+<div class="group bg-surface-container-highest p-12 border-t-4 border-primary hover:bg-primary transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary mb-8" data-icon="account_balance">account_balance</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-on-primary font-bold mb-4">Corporate Law</h3>
+<p class="text-on-surface-variant group-hover:text-primary-fixed leading-relaxed">Governance, mergers, and institutional restructuring with surgical precision.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-primary/40 group-hover:text-on-primary/60">Practice Area 01</span>
+</div>
+<!-- Card 2 -->
+<div class="group bg-surface-container p-12 border-t-4 border-tertiary hover:bg-tertiary transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-on-tertiary mb-8" data-icon="gavel">gavel</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-on-tertiary font-bold mb-4">High-Stakes Litigation</h3>
+<p class="text-on-surface-variant group-hover:text-tertiary-fixed leading-relaxed">Aggressive defense and prosecution strategies for complex commercial disputes.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-tertiary/40 group-hover:text-on-tertiary/60">Practice Area 02</span>
+</div>
+<!-- Card 3 -->
+<div class="group bg-surface-container-highest p-12 border-t-4 border-primary hover:bg-primary transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary mb-8" data-icon="copyright">copyright</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-on-primary font-bold mb-4">Intellectual Property</h3>
+<p class="text-on-surface-variant group-hover:text-primary-fixed leading-relaxed">Protecting the intangible assets that define market leadership.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-primary/40 group-hover:text-on-primary/60">Practice Area 03</span>
+</div>
+<!-- Card 4 -->
+<div class="group bg-surface-container p-12 border-t-4 border-outline hover:bg-on-surface transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-on-surface-variant group-hover:text-surface mb-8" data-icon="public">public</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-surface font-bold mb-4">Global Trade</h3>
+<p class="text-on-surface-variant group-hover:text-surface-variant leading-relaxed">Navigating international regulatory frameworks across 40+ jurisdictions.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-outline group-hover:text-surface/40">Practice Area 04</span>
+</div>
+<!-- Card 5 -->
+<div class="group bg-surface-container-highest p-12 border-t-4 border-primary hover:bg-primary transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary group-hover:text-on-primary mb-8" data-icon="shield">shield</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-on-primary font-bold mb-4">Crisis Management</h3>
+<p class="text-on-surface-variant group-hover:text-primary-fixed leading-relaxed">Immediate response protocols for regulatory investigations and white-collar defense.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-primary/40 group-hover:text-on-primary/60">Practice Area 05</span>
+</div>
+<!-- Card 6 -->
+<div class="group bg-surface-container p-12 border-t-4 border-tertiary hover:bg-tertiary transition-colors duration-500 min-h-[400px] flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:text-on-tertiary mb-8" data-icon="hub">hub</span>
+<h3 class="font-headline text-3xl text-primary group-hover:text-on-tertiary font-bold mb-4">Private Equity</h3>
+<p class="text-on-surface-variant group-hover:text-tertiary-fixed leading-relaxed">Sophisticated counsel for complex fund formations and transactional lifecycles.</p>
+</div>
+<span class="font-label text-xs uppercase tracking-widest text-tertiary/40 group-hover:text-on-tertiary/60">Practice Area 06</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats/About Section -->
+<section class="py-32 px-12 bg-primary text-on-primary overflow-hidden relative">
+<div class="absolute inset-0 opacity-20 mix-blend-overlay">
+<img alt="Minimalist abstract" class="w-full h-full object-cover grayscale" data-alt="High-contrast grayscale abstract pattern of shadows and highlights on a modern architectural surface with geometric lines" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYylNx8GsR2NZ5UHBvPtVD0_V5CYXmA_ao96Sib6KWZovmS6sTJHz55wlrglbwEB92GHbw6Grx6OSSw4RQYc4qBYrWWWQAs2NMNxWW4eLJmqEktjWoOMhOSQgI-_4lKya9gxIocSoUQq_CVYaeZ8mWqqsRS73KaD8NIrzC2k6ACGwtuWhwPMMAvTIojFfJ5RBcijDv5T3nVTy6_YCswLESbYTRs0f2VBVIMlU_hqjjTm1YzUqr-luNyWIm0JOQW3EMC_sCI-aeWGdu"/>
+</div>
+<div class="max-w-7xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+<div>
+<h2 class="font-headline text-5xl md:text-7xl font-bold mb-12 tracking-tight">Decades of <br/><span class="italic text-primary-fixed">Unwavering</span> Precedent.</h2>
+<div class="space-y-12">
+<div class="flex gap-8">
+<span class="font-headline text-6xl text-primary-fixed-dim font-black opacity-40 italic shrink-0">50+</span>
+<div>
+<h4 class="font-label uppercase tracking-widest text-sm mb-2">Years of Excellence</h4>
+<p class="text-primary-fixed leading-relaxed max-w-md">Our history is built on the success of the world's most influential corporations and sovereigns.</p>
+</div>
+</div>
+<div class="flex gap-8">
+<span class="font-headline text-6xl text-primary-fixed-dim font-black opacity-40 italic shrink-0">$2B+</span>
+<div>
+<h4 class="font-label uppercase tracking-widest text-sm mb-2">Assets Recovered</h4>
+<p class="text-primary-fixed leading-relaxed max-w-md">A track record of significant financial victories in complex cross-border arbitration.</p>
+</div>
+</div>
+<div class="flex gap-8">
+<span class="font-headline text-6xl text-primary-fixed-dim font-black opacity-40 italic shrink-0">98%</span>
+<div>
+<h4 class="font-label uppercase tracking-widest text-sm mb-2">Retained Counsel</h4>
+<p class="text-primary-fixed leading-relaxed max-w-md">Our clients remain with us for generations, trusting our firm's enduring institutional memory.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="aspect-[4/5] bg-surface-container-highest/10 backdrop-blur-3xl border border-on-primary/10 flex items-center justify-center relative group p-1">
+<img alt="Stone detail" class="w-full h-full object-cover filter brightness-50" data-alt="Macro detail of a dark polished marble surface with intricate natural white veins, reflecting deep elegance and permanence" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfVO9PcrJ9sb6qtRY8vmxdCgvXVJG2bQW_gDjiphTho6fjt1B17cUO8TQi0fCafwZqVmq9lD05xGR871HXDUbELz9WzCO_nhDrklOvGbb-lFeXwheo3w-89M7ib7oODOKUjafHIgsxEENz0CpAaJBwtPL632-UPW4FRYAFqUy9xNmZLVIizWE4x2CSulFtiXQowydENtSG7A9Gp5HTEQXZb-RyL3UjHLyukFe9dQo1XSPlbmzdkme5oB2KvU2AGA06M-Gydi3_LoJB"/>
+<div class="absolute inset-0 flex flex-col justify-end p-12">
+<p class="font-headline text-4xl italic text-on-primary">"The firm that understands the architecture of power."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="py-32 px-12 bg-surface">
+<div class="max-w-7xl mx-auto">
+<h2 class="font-label uppercase tracking-[0.5em] text-primary text-center mb-24">Global Verdicts</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<!-- Quote 1 -->
+<div class="relative pl-12 border-l-2 border-tertiary">
+<span class="absolute -left-4 -top-8 text-8xl font-headline text-tertiary opacity-10">“</span>
+<blockquote class="font-headline text-3xl italic text-primary leading-snug mb-8">
+                        In an era of rapid disruption, Morrison &amp; Associates provides the stable foundation necessary for long-term strategic growth. Their precision is unparalleled.
+                    </blockquote>
+<cite class="not-italic">
+<span class="block font-label uppercase tracking-widest text-xs font-black text-on-surface">Chief Executive Officer</span>
+<span class="block font-body text-outline text-sm">Fortune 500 Energy Conglomerate</span>
+</cite>
+</div>
+<!-- Quote 2 -->
+<div class="relative pl-12 border-l-2 border-primary">
+<span class="absolute -left-4 -top-8 text-8xl font-headline text-primary opacity-10">“</span>
+<blockquote class="font-headline text-3xl italic text-primary leading-snug mb-8">
+                        The firm’s ability to navigate the intersection of law and complex technology has been instrumental in our successful public offering and expansion.
+                    </blockquote>
+<cite class="not-italic">
+<span class="block font-label uppercase tracking-widest text-xs font-black text-on-surface">General Counsel</span>
+<span class="block font-body text-outline text-sm">Pioneer Tech Systems</span>
+</cite>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-32 px-12 bg-surface-container-high overflow-hidden relative">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-24 relative z-10">
+<div>
+<h2 class="font-headline text-6xl text-primary font-bold mb-8">Engage the <br/>Authority.</h2>
+<p class="font-body text-xl text-on-surface-variant mb-12 max-w-md">Our intake specialists are prepared to review your requirements with total discretion.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary">location_on</span>
+<span class="font-label text-sm uppercase tracking-widest">74 Wall St, New York, NY 10005</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary">call</span>
+<span class="font-label text-sm uppercase tracking-widest">+1 (212) 555-0198</span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-tertiary">mail</span>
+<span class="font-label text-sm uppercase tracking-widest">inquiry@morrison-law.com</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-12 shadow-2xl">
+<form class="space-y-10">
+<div class="space-y-4">
+<label class="font-label uppercase tracking-widest text-[10px] font-black text-primary">Full Identity</label>
+<input class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all px-0 py-4 placeholder:text-outline-variant font-body" placeholder="Johnathan Doe, Esq." type="text"/>
+</div>
+<div class="space-y-4">
+<label class="font-label uppercase tracking-widest text-[10px] font-black text-primary">Corporate Email</label>
+<input class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all px-0 py-4 placeholder:text-outline-variant font-body" placeholder="j.doe@enterprise.com" type="email"/>
+</div>
+<div class="space-y-4">
+<label class="font-label uppercase tracking-widest text-[10px] font-black text-primary">Scope of Engagement</label>
+<textarea class="w-full bg-surface-container-low border-b-2 border-outline focus:border-primary focus:ring-0 transition-all px-0 py-4 placeholder:text-outline-variant font-body resize-none" placeholder="Brief overview of legal requirements..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-6 font-label uppercase tracking-widest text-sm hover:bg-primary-container transition-all">Submit Protocol</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer (Shared Component) -->
+<footer class="w-full py-16 px-12 flex flex-col items-center gap-8 bg-stone-100 dark:bg-stone-900 rounded-none border-t-4 border-emerald-900 font-sans uppercase tracking-widest text-[10px]">
+<div class="text-lg font-black text-emerald-950">Morrison &amp; Associates</div>
+<div class="flex flex-wrap justify-center gap-10">
+<a class="text-stone-500 hover:text-emerald-700 underline decoration-emerald-700/30 linear transition-all" href="#">Legal Notice</a>
+<a class="text-stone-500 hover:text-emerald-700 underline decoration-emerald-700/30 linear transition-all" href="#">Privacy Policy</a>
+<a class="text-stone-500 hover:text-emerald-700 underline decoration-emerald-700/30 linear transition-all" href="#">Terms of Service</a>
+<a class="text-stone-500 hover:text-emerald-700 underline decoration-emerald-700/30 linear transition-all" href="#">Accessibility</a>
+</div>
+<div class="text-stone-500 text-center">
+            © 2024 Morrison &amp; Associates. All rights reserved. Precision in Practice.
+        </div>
+</footer>
+</body></html>
